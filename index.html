@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina do Sabor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="https://i.pinimg.com/736x/f1/21/67/f121678017171242e0c061a5fbab1105.jpg" alt="Logo da Cantina" id="logo">
+        <nav>
+            <a href="#salgados">Salgados</a>
+            <a href="#doces">Doces</a>
+            <a href="#bebidas">Bebidas</a>
+            <button id="toggle-carrinho">Ver Carrinho</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="produtos salgados" id="salgados">
+            <h2>Salgados</h2>
+            <article class="produto-item">
+                <img class="foto" src="https://www.receiteria.com.br/wp-content/uploads/hamburgao-de-forno-capa.jpeg" alt="Hamburgão de Forno">
+                <h3>Hamburgão</h3>
+                <p>R$ 9,50</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Hamburgão', 9.50)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaS5tgro3bPaqGcMvNBDOHZQpAG2pwhkyApA&s" alt="Coxinha de Frango">
+                <h3>Coxinha</h3>
+                <p>R$ 7,00</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Coxinha', 7.00)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="https://muffatosupermercados.vtexassets.com/arquivos/ids/387775/7892840817077---Salgadinho-De-Trigo-Churrasco-Torcida-Pacote-100G---1.jpg?v=638531853072230000" alt="Salgadinho Torcida sabor churrasco">
+                <h3>Torcida</h3>
+                <p>R$ 3,50</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Torcida', 3.50)">Adicionar</button>
+            </article>
+        </section>
+
+        <section class="produtos doces" id="doces">
+            <h2>Doces</h2>
+            <article class="produto-item">
+                <img class="foto" src="https://diekarambolage.wordpress.com/wp-content/uploads/2012/02/schokokuss.jpg" alt="Doce teta de negra">
+                <h3>Teta de Negra</h3>
+                <p>R$ 4,50</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Teta de Negra', 4.50)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="https://cdn.awsli.com.br/600x700/2738/2738763/produto/298338207/202408260834142331novo_projeto_5-d9j920h4y8.png" alt="Stickadinho">
+                <h3>Stickadinho</h3>
+                <p>R$ 5,00</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Stickadinho', 5.00)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6mfEu0ERms9lAMSsPoIZTEee2fc-7fKN8-g&s" alt="Barrinha proteica de chocolate">
+                <h3>Barrinha Proteica</h3>
+                <p>R$ 6,00</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Barrinha Proteica', 6.00)">Adicionar</button>
+            </article>
+        </section>
+
+        <section class="produtos bebidas" id="bebidas">
+            <h2>Bebidas</h2>
+            <article class="produto-item">
+                <img class="foto" src="https://drogal.vtexassets.com/arquivos/ids/264563/177004.jpg?v=638906075167470000" alt="Lata de Coca-Cola Zero">
+                <h3>Coca-Cola Zero</h3>
+                <p>R$ 6,50</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Coca-Cola Zero', 6.50)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="https://drogariaspacheco.vteximg.com.br/arquivos/ids/659673-1000-1000/641693---energetico-monster-energy-473ml-spal.jpg?v=637496175101070000" alt="Lata de energético Monster">
+                <h3>Monster</h3>
+                <p>R$ 10,00</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Monster', 10.00)">Adicionar</button>
+            </article>
+            <article class="produto-item">
+                <img class="foto" src="" alt="Garrafa de Guaraná">
+                <h3>Guaraná</h3>
+                <p>R$ 6,00</p>
+                <button class="botao-adicionar" onclick="adicionarAoCarrinho('Guaraná', 6.00)">Adicionar</button>
+            </article>
+        </section>
+
+        <section class="carrinho" id="carrinho">
+            <h2>Meu Carrinho</h2>
+            <ul id="lista-carrinho">
+                </ul>
+            <div class="carrinho-total">
+                <p>Total: R$ <span id="carrinho-total">0.00</span></p>
+            </div>
+            <button class="limpar-carrinho">Limpar Carrinho</button>
+        </section>
+    </main>
+
+    <footer>
+        <h3>©Todos os direitos reservados - CantinaDaEtec</h3>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+/* Estilos Globais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF8E1; /* Amarelo muito claro, quase bege */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #424242; /* Cinza escuro para melhor legibilidade */
+}
+
+/* Estilos do Cabeçalho (Header) */
+header {
+    height: 20vh;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFD54F; /* Amarelo médio e vibrante */
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave para destacar o cabeçalho */
+}
+
+header #logo {
+    height: 90%;
+    width: 10%;
+    border-radius: 20px;
+}
+
+header nav {
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+header nav a {
+    text-decoration: none;
+    font-size: 1.6rem;
+    color: #424242; /* Cor de texto em contraste com o amarelo */
+    font-weight: bold;
+    transition: color 0.3s ease; /* Transição suave na cor */
+}
+
+header nav a:hover {
+    color: #FF6F00; /* Laranja queimado no hover */
+}
+
+/* Estilos do Conteúdo Principal (Main) e Produtos */
+main {
+    padding: 20px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que os itens quebrem a linha em telas menores */
+    background-color: #FFFDE7; /* Cor de fundo para as seções */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    gap: 20px; /* Espaço entre os itens */
+}
+
+.produtos h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 2.5rem;
+    color: #FF6F00;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #FFCD4A; /* Linha amarela para destacar o título */
+    padding-bottom: 10px;
+}
+
+/* Estilos para cada item de produto */
+.produto-item {
+    width: 28%; /* Use porcentagem para ser mais responsivo */
+    min-height: 400px; /* Altura mínima para que os cards não encolham */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease; /* Efeito de zoom no hover */
+}
+
+.produto-item:hover {
+    transform: translateY(-5px); /* Move o item levemente para cima */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.produto-item h3 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #5D4037; /* Marrom escuro para o título */
+}
+
+.produto-item p {
+    font-size: 1.2rem;
+    color: #795548; /* Tom mais claro de marrom */
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.produto-item .foto {
+    height: 150px;
+    width: 150px;
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorção */
+    border-radius: 15px;
+    border: solid 2px #FFCD4A;
+}
+
+/* Estilos do Botão */
+.botao-adicionar {
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: #FFB300; /* Amarelo mais escuro para o botão */
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao-adicionar:hover {
+    background-color: #FF8F00; /* Cor mais escura no hover */
+    transform: scale(1.05); /* Pequeno zoom no hover */
+}
+
+/* Estilos do Rodapé (Footer) */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #FFD54F;
+    color: #424242;
+    font-size: 1rem;
+    box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.1);
+}
+/* Estilos para o Carrinho de Compras */
+.carrinho {
+    display: none; /* Esconde o carrinho por padrão */
+    background-color: #FFFDE7;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+.carrinho h2 {
+    text-align: center;
+    color: #FF6F00;
+    margin-bottom: 20px;
+}
+
+#lista-carrinho {
+    list-style: none;
+    padding: 0;
+    border-top: 2px solid #FFCD4A;
+}
+
+.carrinho-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #FFD54F;
+    font-size: 1.1rem;
+}
+
+.carrinho-item button {
+    background-color: transparent;
+    border: none;
+    color: #FF6F00;
+    font-size: 1.5rem;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.carrinho-total {
+    text-align: right;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #5D4037;
+}
+
+.limpar-carrinho {
+    background-color: #D32F2F;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    display: block; /* Ocupa a largura total */
+    width: 100%;
+    text-align: center;
+}
+
+.limpar-carrinho:hover {
+    background-color: #B71C1C;
+}
+
+/* Estilo para o botão no header */
+#toggle-carrinho {
+    background-color: #FFCD4A;
+    color: #424242;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#toggle-carrinho:hover {
+    background-color: #FFB300;
+}
